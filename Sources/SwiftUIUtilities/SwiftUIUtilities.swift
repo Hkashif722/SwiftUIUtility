@@ -70,7 +70,6 @@ public enum SwiftUIUtilitiesModule {
 
 
 public struct SwiftUtilityConfig: Sendable {
-    public let encryptionDecryptionKey: String
     public let isBlobEnabled: Bool
     public let orgCode: String
     public let configurableDate: String
@@ -80,7 +79,6 @@ public struct SwiftUtilityConfig: Sendable {
     public let lxpBlobPath1: String
 
     public init(
-        encryptionDecryptionKey: String,
         isBlobEnabled: Bool,
         orgCode: String,
         configurableDate: String,
@@ -89,7 +87,6 @@ public struct SwiftUtilityConfig: Sendable {
         lxpBlobPath: String,
         lxpBlobPath1: String
     ) {
-        self.encryptionDecryptionKey = encryptionDecryptionKey
         self.isBlobEnabled = isBlobEnabled
         self.orgCode = orgCode
         self.configurableDate = configurableDate

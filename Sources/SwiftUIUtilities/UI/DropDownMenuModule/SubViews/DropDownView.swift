@@ -61,7 +61,12 @@ struct DropDownView<Control, Dropdown>: View where Control: View, Dropdown: View
             dropdown()
         } label: {
             // This is the control view that triggers the menu.
-            control()
+            if #available(iOS 26.0, *) {
+                control()
+                    .glassEffect(.identity)
+            } else {
+                control()
+            }
         }
     }
 }

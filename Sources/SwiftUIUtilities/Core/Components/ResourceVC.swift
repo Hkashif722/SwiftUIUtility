@@ -120,12 +120,7 @@ public class ResourceVC: UIViewController {
     }
 
     private func loadLocalResource() {
-        let courseFile = filePath.replace(" ", replacement: "%20")
-        var finalUrl = courseFile
-
-        if !courseFile.isValidURL {
-            finalUrl = EncryptDecryptUtility.shared.newDecryptString(responseStr: courseFile)
-        }
+        let finalUrl = filePath.replace(" ", replacement: "%20")
 
         if fromAssignment {
             guard let fileUrl = ResourceUtils.createENCURL(from: finalUrl) else { return }
